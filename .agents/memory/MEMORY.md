@@ -1,0 +1,1 @@
+- [gameHtml generation](gamehtmlgen.md) — Split into 40KB chunks to avoid Babel/Metro parse failure on large string literals.

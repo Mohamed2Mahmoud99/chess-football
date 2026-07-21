@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Chess Football"
+version = "1.0.0"
+id = "artifacts/chess-football"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23927
+
+[services.development]
+run = "pnpm --filter @workspace/chess-football run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/chess-football", "run", "build" ]
+publicDir = "artifacts/chess-football/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23927"
+BASE_PATH = "/"

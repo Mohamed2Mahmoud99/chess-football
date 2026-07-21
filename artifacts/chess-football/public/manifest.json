@@ -1,0 +1,22 @@
+{
+  "name": "Chess Football",
+  "short_name": "Chess⚽Football",
+  "description": "Football meets chess — a tactical hybrid game",
+  "start_url": "/game.html",
+  "display": "standalone",
+  "background_color": "#0e0a05",
+  "theme_color": "#c8922a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

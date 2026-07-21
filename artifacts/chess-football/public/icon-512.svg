@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1208"/>
+      <stop offset="100%" stop-color="#0e0a05"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="80" fill="url(#bg)"/>
+  <!-- Chess board pattern -->
+  <g transform="translate(56,56) scale(1.56)">
+    <rect x="0" y="0" width="128" height="128" rx="4" fill="#261a0a"/>
+    <rect x="32" y="0" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="96" y="0" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="0" y="32" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="64" y="32" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="32" y="64" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="96" y="64" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="0" y="96" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <rect x="64" y="96" width="32" height="32" fill="#c8922a" opacity="0.3"/>
+    <!-- Knight piece (♞) -->
+    <text x="64" y="68" font-family="serif" font-size="40" fill="#f5edd8" text-anchor="middle" dominant-baseline="middle">♞</text>
+    <!-- Football soccer ball -->
+    <circle cx="80" cy="24" r="10" fill="#f5edd8" stroke="#261a0a" stroke-width="1.5"/>
+    <path d="M80 17 L80 31 M72 20 L88 28 M72 28 L88 20" stroke="#261a0a" stroke-width="1.2" fill="none"/>
+  </g>
+</svg>
