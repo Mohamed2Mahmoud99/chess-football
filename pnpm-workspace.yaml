@@ -81,4 +81,3 @@ overrides:
 allowBuilds:
   dtrace-provider: true
   esbuild: true
-  stockfish: true
